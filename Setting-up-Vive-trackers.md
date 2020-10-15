@@ -2,7 +2,7 @@ Tutorial to create the right bindings between Unreal and the Vive trackers.
 
 ### Before starting
 
-- Log in into steam
+- Login into steam
 - Have SteamVR running;
 - Have a tracker switched on and connected to SteamVR.
 - Run the Unreal scene so that SteamVR knows which scene you want to run with the Vive trackers.
