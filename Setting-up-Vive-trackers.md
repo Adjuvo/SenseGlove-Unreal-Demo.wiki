@@ -11,7 +11,7 @@ Tutorial to create the right bindings between Unreal and the Vive trackers.
 
 Go to the SteamVR program and right mouse click on the tracker and click on the "Manage Vive Trackers".
 
-
+![](https://github.com/Adjuvo/SenseGlove-Unreal-Demo/blob/release/Wiki%20images/SteamVRRightMouse.jpg)
 
 At the SteamVR settings menu, click on manage Vive Trackers and put Tracker Role on "Waist".
 Then click on "Show old binding UI" (make sure advance settings in the bottom left corner of the setting screen are on show).
