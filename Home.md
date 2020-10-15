@@ -8,5 +8,5 @@ Here, you can find how to use our Sense Glove with the Unreal Blueprints and the
 - [Senseglove plugin for Unreal](https://github.com/Adjuvo/SenseGlove-Unreal-Plugin)
 
 ### Tutorials
-- [Setting up the Vive trackers](https://github.com/Adjuvo/SenseGlove-Unreal-Demo/wiki/Setting-up-Vive-trac).
+- [Setting up the Vive trackers](https://github.com/Adjuvo/SenseGlove-Unreal-Demo/wiki/Setting-up-Vive-trackers).
 
