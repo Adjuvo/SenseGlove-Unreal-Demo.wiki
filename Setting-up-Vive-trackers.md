@@ -1,1 +1,1 @@
-Tutorial to create the right bindings between Unreal and the Vive trackers; here
+Tutorial to create the right bindings between Unreal and the Vive trackers.
